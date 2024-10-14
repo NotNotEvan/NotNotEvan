@@ -6,11 +6,11 @@ Software Engineer
 
 As a former Data Analyst in the Navy, my journey into coding began with Python scripting for data analysis, sparking a deep interest in software development. I'm currently pursuing a Bachelor's degree in Computer Science, aiming to graduate by the end of 2025. 
 
-At Black Cape, Inc., where I'm an intern Software Engineer, I'm honing my skills in UI/UX design and backend logic, primarily for government contracts. This journey in tech has been exhilarating, and I eagerly anticipate contributing to more innovative projects in the future!
+I'm currently a frontend developer at Black Cape, Inc., honing my skills in UI/UX design with TypeScript/React. I started at Black Cape in November 2023 as an intern during my transition out of the Navy and switched to full-time in March 2024. My time at Black Cape has been a wonderful experience working with some of the smartest people in the industry, learning from my mentors, and even getting to train/review code for some interns myself. 
 
-* 🌍  I'm based in Washington, D.C.
-* ✉️  You can contact me at [evanjameslovett@gmail.com](mailto:evanjameslovett@gmail.com)
-* 🧠  I'm learning more about React, database infrastructure, user profile management, and LOTS more.
+* 🌍  I'm based in Charlottesville, VA.
+* ✉️  You can contact me at [evanjameslovett@gmail.com](mailto:evanjameslovett@gmail.com).
+* 🧠  I'm currently learning and honing my skills with React on a daily basis. 
 * 🤝  I'm open to collaborating on ANYTHING! I may not be the most profound programer out there, but I'm willing to learn all I can and produce products to the best of my ability!
 
 ### Skills
