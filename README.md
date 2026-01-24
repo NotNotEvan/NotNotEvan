@@ -3,7 +3,7 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 
 UI/UX Developer
 -----------------
-I'm currently a frontend developer at Black Cape, Inc., honing my skills in UI/UX design with TypeScript/React and various UI libraries and frameworks.
+I'm currently a frontend developer at Black Cape, Inc., honing my skills in UI/UX design and development.
 
 * 🌍  I'm based in Charlottesville, VA.
 * ✉️  You can contact me at [evanjameslovett@gmail.com](mailto:evanjameslovett@gmail.com).
