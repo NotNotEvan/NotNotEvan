@@ -1,9 +1,9 @@
 Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Evan Lovett
 ===================================================================================================================================
 
-UI/UX Developer
+Front-end Developer
 -----------------
-I'm currently a frontend developer at Black Cape, Inc., honing my skills in UI/UX design and development.
+I'm currently a front-end developer at Black Cape, Inc., honing my skills in UI/UX design and development.
 
 * 🌍  I'm based in Charlottesville, VA.
 * ✉️  You can contact me at [evanjameslovett@gmail.com](mailto:evanjameslovett@gmail.com).
